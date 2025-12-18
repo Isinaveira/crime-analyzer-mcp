@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+__pycache__/
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# Build outputs
+dist/
+build/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Large Data Files
+*.geojson
+*.csv
+backend/data/
+
+# Logs
+*.log
